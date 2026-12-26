@@ -1,0 +1,10 @@
+__pycache__/
+*.npz
+*.pt
+*.bin
+*.pgn
+*.exe
+engine
+backups/
+panel.json
+chess_gui.json

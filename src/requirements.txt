@@ -1,0 +1,7 @@
+numpy
+chess
+torch
+zstandard
+mss
+opencv-python
+pynput
