@@ -78,3 +78,6 @@ Options for `match.py`: `--elo` (from 1320), `--depth` (Python network, default 
 Recalibrate whenever the board's size, position or style changes.
 
 Use this for analysis only. Getting hints while playing against people is cheating and will get you banned.
+
+## You can also use panel.py for gui
+Just open panel.py and gui will apper.
