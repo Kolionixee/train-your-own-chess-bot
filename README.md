@@ -81,3 +81,8 @@ Use this for analysis only. Getting hints while playing against people is cheati
 
 ## You can also use panel.py for gui
 Just open panel.py and gui will apper.
+
+## ONE FAQ
+
+  1. Is this made with AI?
+    -Indeed, yes, claude made it.
